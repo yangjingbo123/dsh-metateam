@@ -1,0 +1,45 @@
+{
+  "design": "One local branch on the original training cases; all three frozen teams on the new holdout; no test feedback",
+  "model": "deepseek-flash",
+  "provider": "deepseek-account",
+  "compact": true,
+  "phase_timeout_seconds": 110,
+  "episode_timeout_seconds": 110,
+  "estimated_stop_cny": 5.0,
+  "estimated_cny_rates_per_million": {
+    "inputTokens": 2,
+    "outputTokens": 8,
+    "cacheReadTokens": 0.04,
+    "cacheWriteTokens": 2
+  },
+  "dataset_sha256": "2815afffca4e470d1dfbc81e625160447df1109ce371968181c9e1e6b90443a3",
+  "prior": "../hiddenbench-small-01",
+  "prior_results_sha256": "79f9e96ef00860a6abfc21f3f9abe08407f59b480d4f37a0c50ee38a3663db8d",
+  "evolution_ids": [
+    17,
+    23,
+    36,
+    48
+  ],
+  "original_holdout_ids": [
+    5,
+    7,
+    13,
+    53,
+    56,
+    60,
+    62,
+    65
+  ],
+  "new_holdout_ids": [
+    14,
+    18,
+    20,
+    27,
+    54,
+    57,
+    59,
+    63
+  ],
+  "collaborative_checkpoint": "v000004"
+}

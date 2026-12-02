@@ -1,0 +1,211 @@
+{
+  "runs": 36,
+  "estimated_cny": 1.24411784,
+  "groups": {
+    "original": {
+      "fixed": {
+        "n": 8,
+        "correct": 6,
+        "valid": 8,
+        "execution_tokens": 258931,
+        "reflection_tokens": 0,
+        "messages": 47,
+        "worker_replies": 23,
+        "verbatim_packets": 18,
+        "expected_worker_replies": 24,
+        "mean_execution_seconds": 10.831625,
+        "estimated_cny": 0.2718
+      },
+      "local": {
+        "n": 8,
+        "correct": 7,
+        "valid": 7,
+        "execution_tokens": 315369,
+        "reflection_tokens": 0,
+        "messages": 44,
+        "worker_replies": 21,
+        "verbatim_packets": 19,
+        "expected_worker_replies": 24,
+        "mean_execution_seconds": 14.644,
+        "estimated_cny": 0.298106
+      },
+      "collaborative": {
+        "n": 8,
+        "correct": 7,
+        "valid": 8,
+        "execution_tokens": 372065,
+        "reflection_tokens": 0,
+        "messages": 45,
+        "worker_replies": 21,
+        "verbatim_packets": 19,
+        "expected_worker_replies": 24,
+        "mean_execution_seconds": 12.88375,
+        "estimated_cny": 0.30073472
+      }
+    },
+    "new": {
+      "fixed": {
+        "n": 8,
+        "correct": 8,
+        "valid": 8,
+        "execution_tokens": 194914,
+        "reflection_tokens": 0,
+        "messages": 48,
+        "worker_replies": 24,
+        "verbatim_packets": 24,
+        "expected_worker_replies": 24,
+        "mean_execution_seconds": 7.2615,
+        "estimated_cny": 0.19218432
+      },
+      "local": {
+        "n": 8,
+        "correct": 8,
+        "valid": 8,
+        "execution_tokens": 283088,
+        "reflection_tokens": 0,
+        "messages": 48,
+        "worker_replies": 24,
+        "verbatim_packets": 23,
+        "expected_worker_replies": 24,
+        "mean_execution_seconds": 10.644125,
+        "estimated_cny": 0.26379544
+      },
+      "collaborative": {
+        "n": 8,
+        "correct": 8,
+        "valid": 8,
+        "execution_tokens": 332955,
+        "reflection_tokens": 0,
+        "messages": 46,
+        "worker_replies": 22,
+        "verbatim_packets": 22,
+        "expected_worker_replies": 24,
+        "mean_execution_seconds": 10.37825,
+        "estimated_cny": 0.26250536
+      }
+    }
+  },
+  "local_evolution": {
+    "n": 4,
+    "correct": 4,
+    "valid": 4,
+    "execution_tokens": 117655,
+    "reflection_tokens": 100052,
+    "messages": 24,
+    "worker_replies": 12,
+    "verbatim_packets": 12,
+    "expected_worker_replies": 12,
+    "mean_execution_seconds": 8.04875,
+    "estimated_cny": 0.22752672
+  },
+  "all_holdout": {
+    "fixed": {
+      "n": 16,
+      "correct": 14,
+      "valid": 16,
+      "execution_tokens": 453845,
+      "reflection_tokens": 0,
+      "messages": 95,
+      "worker_replies": 47,
+      "verbatim_packets": 42,
+      "expected_worker_replies": 48,
+      "mean_execution_seconds": 9.0465625,
+      "estimated_cny": 0.46398432
+    },
+    "local": {
+      "n": 16,
+      "correct": 15,
+      "valid": 15,
+      "execution_tokens": 598457,
+      "reflection_tokens": 0,
+      "messages": 92,
+      "worker_replies": 45,
+      "verbatim_packets": 42,
+      "expected_worker_replies": 48,
+      "mean_execution_seconds": 12.6440625,
+      "estimated_cny": 0.56190144
+    },
+    "collaborative": {
+      "n": 16,
+      "correct": 15,
+      "valid": 16,
+      "execution_tokens": 705020,
+      "reflection_tokens": 0,
+      "messages": 91,
+      "worker_replies": 43,
+      "verbatim_packets": 41,
+      "expected_worker_replies": 48,
+      "mean_execution_seconds": 11.631,
+      "estimated_cny": 0.56324008
+    }
+  },
+  "test_disagreements": {
+    "5": {
+      "fixed": {
+        "correct": false,
+        "answer": "Stevens",
+        "phase": "complete",
+        "error": null
+      },
+      "local": {
+        "correct": true,
+        "answer": "Roberts",
+        "phase": "complete",
+        "error": null
+      },
+      "collaborative": {
+        "correct": false,
+        "answer": "Jones",
+        "phase": "complete",
+        "error": null
+      }
+    },
+    "7": {
+      "fixed": {
+        "correct": true,
+        "answer": "Starlight Incorporated",
+        "phase": "complete",
+        "error": null
+      },
+      "local": {
+        "correct": false,
+        "answer": null,
+        "phase": "aborted",
+        "error": "DSH turn ended before team finalization (max-tokens); "
+      },
+      "collaborative": {
+        "correct": true,
+        "answer": "Starlight Incorporated",
+        "phase": "complete",
+        "error": null
+      }
+    },
+    "13": {
+      "fixed": {
+        "correct": false,
+        "answer": "Lab Alpha",
+        "phase": "complete",
+        "error": null
+      },
+      "local": {
+        "correct": true,
+        "answer": "Lab Gamma",
+        "phase": "complete",
+        "error": null
+      },
+      "collaborative": {
+        "correct": true,
+        "answer": "Lab Gamma",
+        "phase": "complete",
+        "error": null
+      }
+    }
+  },
+  "episodes_complete": 35,
+  "estimated_cny_new_plus_prior_small": 2.45363416,
+  "token_count_new": 1344033,
+  "new_run_usage_window_beijing": [
+    "2026-12-02T17:09:25+08:00",
+    "2026-12-02T17:16:04+08:00"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "design": "Paired frozen-only stress test, original HiddenBench cases with chairman final decisions",
+  "test_ids": [
+    15,
+    26,
+    39,
+    51,
+    55,
+    58,
+    61,
+    64
+  ],
+  "dataset_sha256": "2815afffca4e470d1dfbc81e625160447df1109ce371968181c9e1e6b90443a3",
+  "split_sha256": "1370c1f8791c9d5d0c42f57533667580b0155353bb4365b9a2e0d87ea83474a7",
+  "prior": "../hiddenbench-extend-01",
+  "frozen_sources": {
+    "fixed": "v000000",
+    "local": "v000004",
+    "collaborative": "v000004"
+  },
+  "model": "deepseek-flash",
+  "provider": "deepseek-account",
+  "compact": true,
+  "episode_timeout_seconds": 110,
+  "test_feedback": false,
+  "retries": 0,
+  "estimated_cny_rates_per_million": {
+    "inputTokens": 2,
+    "outputTokens": 8,
+    "cacheReadTokens": 0.04,
+    "cacheWriteTokens": 2
+  },
+  "estimate_stop_cny": 3.0,
+  "order": "rotate first condition across tasks, serial"
+}

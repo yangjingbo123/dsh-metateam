@@ -1,0 +1,13 @@
+{
+  "protocol": "HiddenBench official short tasks, DSH chairman final decision (not official voting)",
+  "model": "deepseek-flash",
+  "provider": "deepseek-account",
+  "evolution_ids": [
+    1,
+    2
+  ],
+  "test_ids": [
+    3
+  ],
+  "dataset_sha256": "8684c1c8b02da49bb3a959c9ba352b3eb682c02653a3c508c47b8ed54f7a5df3"
+}

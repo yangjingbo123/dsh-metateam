@@ -1,0 +1,56 @@
+{
+  "completed": 20,
+  "estimated_cny": 1.2095163199999999,
+  "tokens": 1212138,
+  "groups": {
+    "fixed-test": {
+      "n": 8,
+      "correct": 6,
+      "tokens": 258931,
+      "reflection_tokens": 0,
+      "estimated_cny": 0.27180000000000004,
+      "messages": 47,
+      "worker_replies_out_of": 24,
+      "worker_replies": 23,
+      "verbatim_packets": 18,
+      "mean_execution_seconds": 10.831625,
+      "all_workers_responded": 7
+    },
+    "collaborative-test": {
+      "n": 8,
+      "correct": 7,
+      "tokens": 372065,
+      "reflection_tokens": 0,
+      "estimated_cny": 0.30073472,
+      "messages": 45,
+      "worker_replies_out_of": 24,
+      "worker_replies": 21,
+      "verbatim_packets": 19,
+      "mean_execution_seconds": 12.88375,
+      "all_workers_responded": 5
+    },
+    "collaborative-evolve": {
+      "n": 4,
+      "correct": 4,
+      "tokens": 121570,
+      "reflection_tokens": 459572,
+      "estimated_cny": 0.6369816,
+      "messages": 24,
+      "worker_replies_out_of": 12,
+      "worker_replies": 12,
+      "verbatim_packets": 11,
+      "mean_execution_seconds": 8.00075,
+      "all_workers_responded": 4
+    }
+  },
+  "wall_billing_window": [
+    "2026-12-02T16:59:34+08:00",
+    "2026-12-02T17:04:20+08:00"
+  ],
+  "paired_changes": {
+    "13": [
+      "Lab Alpha",
+      "Lab Gamma"
+    ]
+  }
+}

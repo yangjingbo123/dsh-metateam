@@ -1,0 +1,23 @@
+{
+  "kind": "development calibration, fixed-only; batch DSH assignments with official first-free replay, not CalBench negotiation leaderboard",
+  "fixture_git_commit": "9c3fd3e66e69f6fd2e16547a6e71b72d17fa7230",
+  "fixture_sha256": "576ab066b053c5548286aab65fc273431cbc608882297f74cac20b60d70798fa",
+  "case_ids": [
+    "b001_easy_5a_3p_d0p6_c3_1",
+    "b025_medium_5a_3p_d0p8_c3_5",
+    "b044_hard_5a_3p_d1p0_c3_4"
+  ],
+  "selection": "First stored optimum with equal-cost full replay in each chosen density/difficulty stratum; no DSH scores used",
+  "model": "deepseek-flash",
+  "provider": "deepseek-account",
+  "mode": "fixed",
+  "retries": 0,
+  "timeout_seconds": 150,
+  "estimate_stop_cny": 1.0,
+  "estimated_cny_rates_per_million": {
+    "inputTokens": 2,
+    "outputTokens": 8,
+    "cacheReadTokens": 0.04,
+    "cacheWriteTokens": 2
+  }
+}

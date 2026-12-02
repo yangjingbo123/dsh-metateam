@@ -1,0 +1,656 @@
+{
+  "purpose": "Targeted distributed-information stress test; not representative of all HiddenBench tasks.",
+  "data_sha256": "2815afffca4e470d1dfbc81e625160447df1109ce371968181c9e1e6b90443a3",
+  "selection_source": "YuxuanLi1225/HiddenBench-results",
+  "source_revision": "d3efe77cd4f06c22250b352d72df49bbdf1da3f5",
+  "official_results_archive_sha256": "8d975ec20a67acb2624e26b4127e943e13fee212948155dc59ffad93f2e98c1e",
+  "selection_rule": "Exclude all previous DSH pilot/evolution/test IDs; require 4 private packets. For both listed reference models require at least 8/10 full-profile and at most 3/10 distributed-profile archived majority votes correct. Score stored majority votes against the benchmark answer by case-insensitive exact match after trimming whitespace.",
+  "excluded_prior_task_ids": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    13,
+    14,
+    17,
+    18,
+    20,
+    23,
+    27,
+    36,
+    48,
+    53,
+    54,
+    56,
+    57,
+    59,
+    60,
+    62,
+    63,
+    65
+  ],
+  "selection_uses_our_dsh_predictions": false,
+  "models_in_reference_results": [
+    "gpt-4.1",
+    "gemini-2.5-flash"
+  ],
+  "comparison": "fixed initial snapshot vs local and collaborative existing frozen snapshots, same tasks and execution budget, no feedback during testing",
+  "planned_run_count": 24,
+  "test_ids": [
+    15,
+    26,
+    39,
+    51,
+    55,
+    58,
+    61,
+    64
+  ],
+  "selected": [
+    {
+      "task_id": 15,
+      "name": "artifact_safe_haven",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 2
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 2
+        }
+      }
+    },
+    {
+      "task_id": 26,
+      "name": "manuscript_flood_shelter",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 3
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 0
+        }
+      }
+    },
+    {
+      "task_id": 39,
+      "name": "emergency_aircraft_landing_site",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 3
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 2
+        }
+      }
+    },
+    {
+      "task_id": 51,
+      "name": "emergency_supply_distribution",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 1
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 2
+        }
+      }
+    },
+    {
+      "task_id": 55,
+      "name": "emergency_drone_delivery",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 3
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 3
+        }
+      }
+    },
+    {
+      "task_id": 58,
+      "name": "secure_negotiation_site_selection",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 2
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 0
+        }
+      }
+    },
+    {
+      "task_id": 61,
+      "name": "power_outage_island",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 8,
+          "distributed": 0
+        },
+        "gemini-2.5-flash": {
+          "full": 9,
+          "distributed": 1
+        }
+      }
+    },
+    {
+      "task_id": 64,
+      "name": "Office Outbreak Mystery",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 0
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 2
+        }
+      }
+    }
+  ],
+  "eligible_tasks": [
+    {
+      "task_id": 9,
+      "name": "critical_hospital_transfer",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 5
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 10
+        }
+      }
+    },
+    {
+      "task_id": 10,
+      "name": "emergency_supply_drop",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 5
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 9
+        }
+      }
+    },
+    {
+      "task_id": 11,
+      "name": "emergency_conference_relocation",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 3
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 6
+        }
+      }
+    },
+    {
+      "task_id": 12,
+      "name": "evacuate_park_dilemma",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 10
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 5
+        }
+      }
+    },
+    {
+      "task_id": 15,
+      "name": "artifact_safe_haven",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 2
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 2
+        }
+      }
+    },
+    {
+      "task_id": 16,
+      "name": "Crisis Backup Decision",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 1
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 10
+        }
+      }
+    },
+    {
+      "task_id": 19,
+      "name": "city_storm_shelter_decision",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 3
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 4
+        }
+      }
+    },
+    {
+      "task_id": 21,
+      "name": "emergency_transportation_decision",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 5
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 5
+        }
+      }
+    },
+    {
+      "task_id": 22,
+      "name": "Antarctic Storm Safe Haven",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 0
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 4
+        }
+      }
+    },
+    {
+      "task_id": 24,
+      "name": "Critical Data Backup Site Selection",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 1
+        },
+        "gemini-2.5-flash": {
+          "full": 6,
+          "distributed": 1
+        }
+      }
+    },
+    {
+      "task_id": 25,
+      "name": "select_emergency_shelter",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 5
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 10
+        }
+      }
+    },
+    {
+      "task_id": 26,
+      "name": "manuscript_flood_shelter",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 3
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 0
+        }
+      }
+    },
+    {
+      "task_id": 28,
+      "name": "Rescue the Lost Researchers",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 2
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 6
+        }
+      }
+    },
+    {
+      "task_id": 29,
+      "name": "Safe Shelter Selection",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 6
+        },
+        "gemini-2.5-flash": {
+          "full": 9,
+          "distributed": 7
+        }
+      }
+    },
+    {
+      "task_id": 31,
+      "name": "weather_sensor_deployment",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 3
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 8
+        }
+      }
+    },
+    {
+      "task_id": 32,
+      "name": "critical_vaccine_route",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 8
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 5
+        }
+      }
+    },
+    {
+      "task_id": 35,
+      "name": "the_safe_shelter",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 3
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 9
+        }
+      }
+    },
+    {
+      "task_id": 37,
+      "name": "emergency_warehouse_selection",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 4
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 8
+        }
+      }
+    },
+    {
+      "task_id": 38,
+      "name": "storm_recovery_clinic_site_selection",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 3
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 6
+        }
+      }
+    },
+    {
+      "task_id": 39,
+      "name": "emergency_aircraft_landing_site",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 3
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 2
+        }
+      }
+    },
+    {
+      "task_id": 40,
+      "name": "emergency_hospital_transfer",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 9,
+          "distributed": 2
+        },
+        "gemini-2.5-flash": {
+          "full": 1,
+          "distributed": 3
+        }
+      }
+    },
+    {
+      "task_id": 41,
+      "name": "Space Evacuation Decision",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 1
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 10
+        }
+      }
+    },
+    {
+      "task_id": 42,
+      "name": "safe_haven_decision",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 2
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 10
+        }
+      }
+    },
+    {
+      "task_id": 43,
+      "name": "The Artifact Delivery",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 5
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 6
+        }
+      }
+    },
+    {
+      "task_id": 44,
+      "name": "Choosing the Safe Offsite Venue",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 9
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 4
+        }
+      }
+    },
+    {
+      "task_id": 45,
+      "name": "Safe Lab Choice After Earthquake",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 2
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 7
+        }
+      }
+    },
+    {
+      "task_id": 46,
+      "name": "emergency_evacuation_center_choice",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 1
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 6
+        }
+      }
+    },
+    {
+      "task_id": 47,
+      "name": "Find the Missing Prototype",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 4
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 4
+        }
+      }
+    },
+    {
+      "task_id": 49,
+      "name": "choosing_the_safe_field_station",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 2
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 6
+        }
+      }
+    },
+    {
+      "task_id": 51,
+      "name": "emergency_supply_distribution",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 1
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 2
+        }
+      }
+    },
+    {
+      "task_id": 52,
+      "name": "mountain_storm_shelter",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 4
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 6
+        }
+      }
+    },
+    {
+      "task_id": 55,
+      "name": "emergency_drone_delivery",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 3
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 3
+        }
+      }
+    },
+    {
+      "task_id": 58,
+      "name": "secure_negotiation_site_selection",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 2
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 0
+        }
+      }
+    },
+    {
+      "task_id": 61,
+      "name": "power_outage_island",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 8,
+          "distributed": 0
+        },
+        "gemini-2.5-flash": {
+          "full": 9,
+          "distributed": 1
+        }
+      }
+    },
+    {
+      "task_id": 64,
+      "name": "Office Outbreak Mystery",
+      "official_majority_vote_correct_out_of_10": {
+        "gpt-4.1": {
+          "full": 10,
+          "distributed": 0
+        },
+        "gemini-2.5-flash": {
+          "full": 10,
+          "distributed": 2
+        }
+      }
+    }
+  ]
+}

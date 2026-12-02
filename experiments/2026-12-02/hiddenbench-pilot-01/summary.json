@@ -1,0 +1,84 @@
+{
+  "source": "results.jsonl",
+  "runs": 7,
+  "completed": 7,
+  "execution_tokens": 993922,
+  "reflection_tokens": 359681,
+  "holdout": [
+    {
+      "condition": "fixed",
+      "task_id": 3,
+      "answer": "East Town",
+      "success": true,
+      "execution": {
+        "seconds": 28.971,
+        "tokens": 119389,
+        "messages": 12,
+        "responding_workers": [
+          "worker1",
+          "worker2",
+          "worker3"
+        ],
+        "active": [
+          "chairman",
+          "worker1",
+          "worker2",
+          "worker3"
+        ],
+        "phase": "complete",
+        "error": null
+      },
+      "head": "v000000"
+    },
+    {
+      "condition": "local",
+      "task_id": 3,
+      "answer": "East Town",
+      "success": true,
+      "execution": {
+        "seconds": 32.843,
+        "tokens": 173540,
+        "messages": 19,
+        "responding_workers": [
+          "worker1",
+          "worker2",
+          "worker3"
+        ],
+        "active": [
+          "chairman",
+          "worker1",
+          "worker2",
+          "worker3"
+        ],
+        "phase": "complete",
+        "error": null
+      },
+      "head": "v000000"
+    },
+    {
+      "condition": "collaborative",
+      "task_id": 3,
+      "answer": "East Town",
+      "success": true,
+      "execution": {
+        "seconds": 52.935,
+        "tokens": 259289,
+        "messages": 12,
+        "responding_workers": [
+          "worker1",
+          "worker2",
+          "worker3"
+        ],
+        "active": [
+          "chairman",
+          "worker1",
+          "worker2",
+          "worker3"
+        ],
+        "phase": "complete",
+        "error": null
+      },
+      "head": "v000000"
+    }
+  ]
+}

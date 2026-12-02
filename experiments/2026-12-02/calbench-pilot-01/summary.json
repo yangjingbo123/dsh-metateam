@@ -1,0 +1,9 @@
+{
+  "tasks": 3,
+  "full_schedules": 3,
+  "scheduled_meetings": 15,
+  "requested_meetings": 15,
+  "mean_full_schedule_excess_cost": 0,
+  "estimated_cny": 0.521914,
+  "tokens": 469737
+}

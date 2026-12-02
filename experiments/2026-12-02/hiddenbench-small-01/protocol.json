@@ -1,0 +1,31 @@
+{
+  "protocol": "HiddenBench public tasks, DSH chairman final decision (not official voting)",
+  "model": "deepseek-flash",
+  "provider": "deepseek-account",
+  "evolution_ids": [
+    17,
+    23,
+    36,
+    48
+  ],
+  "test_ids": [
+    5,
+    7,
+    13,
+    53,
+    56,
+    60,
+    62,
+    65
+  ],
+  "compact": true,
+  "estimated_cny_rates_per_million": {
+    "inputTokens": 2,
+    "outputTokens": 8,
+    "cacheReadTokens": 0.04,
+    "cacheWriteTokens": 2
+  },
+  "estimate_stop_cny": 5.0,
+  "ceiling_stop": 7,
+  "dataset_sha256": "2815afffca4e470d1dfbc81e625160447df1109ce371968181c9e1e6b90443a3"
+}
